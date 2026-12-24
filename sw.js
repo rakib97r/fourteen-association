@@ -1,4 +1,4 @@
-const CACHE='fourteen-association-v2';
+const CACHE='fourteen-association-v3';
 const FILES=['./','./index.html','./manifest.webmanifest'];
 
 self.addEventListener('install',e=>{
