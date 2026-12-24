@@ -54,3 +54,23 @@ Development branch: `feature/online-multiplayer-ui`
 - Authentication, central database, private file storage, server-side role permissions, cross-device sync and Treasurer push notifications are not connected yet.
 - Do not use this development preview as the official financial ledger until the Supabase backend and migration tests are complete.
 - No NID image upload should be added; NID is intended as a text field only.
+
+
+## Supabase connection scaffold — development only
+
+Branch: `feature/supabase-backend-connection`
+
+Files added:
+- `supabase-config.js`: project URL is prefilled; add the project's **Publishable Key** to `publishableKey`.
+- `supabase-client.js`: browser client helpers for email/password authentication and reading the signed-in user's own profile.
+- `backend-check.html`: isolated Treasurer login and RLS connection test page.
+
+To test:
+1. Put the Supabase **Publishable Key** (not Secret/service_role) in `supabase-config.js`.
+2. Serve this branch over HTTPS or localhost.
+3. Open `backend-check.html`, sign in with the Treasurer email/password, and confirm the profile shows role `treasurer`.
+
+Important:
+- This is a connection test scaffold, not yet the production multi-user ledger.
+- The existing `index.html` still uses Local Storage. Do not record real association payments in multiple devices until database sync and migration tests are complete.
+- Keep this work on the development branch until authentication, data mapping, RLS tests, and backup/recovery tests pass.
