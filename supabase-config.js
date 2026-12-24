@@ -2,5 +2,5 @@
 // The publishable key is designed for browser use; never put a secret/service_role key here.
 window.FOURTEEN_SUPABASE_CONFIG = {
   url: "https://uruiofzjqdugkicabkla.supabase.co",
-  publishableKey: "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE"
+  publishableKey: "sb_publishable_RdtbR8DoUiQLxEIpoPd1ng_5ZOkkwXM"
 };
