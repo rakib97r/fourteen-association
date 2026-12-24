@@ -36,3 +36,21 @@
 - ব্যাকআপ JSON-এ সদস্যের প্রোফাইল ও নথিও অন্তর্ভুক্ত।
 
 সতর্কতা: এটি এখনও স্থানীয় পরীক্ষামূলক সংস্করণ। জরিমানা ও বকেয়ার পূর্ণ FIFO গণনা এই সংস্করণে বাস্তবায়িত নয়; প্রকৃত হিসাবের আগে যাচাই আবশ্যক। বড় নথি আপলোড করবে না এবং নিয়মিত ব্যাকআপ রাখবে।
+
+
+## Online multi-user upgrade — development branch
+
+Development branch: `feature/online-multiplayer-ui`
+
+### First UI refresh
+- Updated the mobile-first interface with a cleaner dashboard, refined spacing, cards, controls and responsive layouts.
+- Added saved Light/Dark/System theme preferences.
+- Added saved language preference (Bengali/English selector); full translation wiring is a follow-up task.
+- Added adjustable text size and per-category notification preferences.
+- Expanded Settings with security, association rules, audit and backup sections.
+
+### Important implementation status
+- This branch is a development preview; the published GitHub Pages app on `main` is unchanged.
+- Authentication, central database, private file storage, server-side role permissions, cross-device sync and Treasurer push notifications are not connected yet.
+- Do not use this development preview as the official financial ledger until the Supabase backend and migration tests are complete.
+- No NID image upload should be added; NID is intended as a text field only.
